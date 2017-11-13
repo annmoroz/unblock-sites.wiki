@@ -98,42 +98,7 @@ Don’t waste your money! Use free WhatsApp calls today from UAE!
 <a href="http://sahrzad.net/plans.php"><img class="alignnone wp-image-1752" src="http://sahrzad.net/blog/wp-content/uploads/2016/01/Get-Started-Button.png" sizes="(max-width: 365px) 100vw, 365px" srcset="http://sahrzad.net/blog/wp-content/uploads/2016/01/Get-Started-Button.png 568w, http://sahrzad.net/blog/wp-content/uploads/2016/01/Get-Started-Button-300x100.png 300w" alt="" width="365" height="122" /></a>
 
 Below you can find the list of reliable vpn providers for using in United Arab Emirates. All the services below offer free trial so you can test the solution before ordering.
-<table>
-<tbody>
-<tr>
-<td width="198"><strong>Sahrzad VPN</strong></td>
-<td></td>
-</tr>
-<tr>
-<td width="198"> <img class="alignnone size-full wp-image-981" src="http://sahrzad.net/blog/wp-content/uploads/2014/09/sahrzadlogo-1.png" alt="sahrzadlogo" width="100" height="106" data-pin-nopin="true" /></td>
-<td></td>
-</tr>
-<tr>
-<td width="198">1 week</td>
-<td>$3.99</td>
-</tr>
-<tr>
-<td width="198">1 month</td>
-<td>$9.99</td>
-</tr>
-<tr>
-<td width="198">3 months</td>
-<td>$27.99</td>
-</tr>
-<tr>
-<td width="198">6 months</td>
-<td>$53.99</td>
-</tr>
-<tr>
-<td width="198">1 year</td>
-<td>$89.99</td>
-</tr>
-<tr>
-<td width="198"> <a href="http://sahrzad.net/plans.php"><img class="alignnone size-full wp-image-808" src="http://sahrzad.net/blog/wp-content/uploads/2015/11/button.viewyouraccount.png" alt="button.viewyouraccount" width="281" height="50" data-pin-nopin="true" /></a></td>
-<td></td>
-</tr>
-</tbody>
-</table>
+
 &nbsp;
 
 &nbsp;
@@ -143,3 +108,4 @@ http://sahrzad.net/blog/unblock-sites-uae-2017/
 http://sahrzad.net/blog/which-vpn-is-safe-to-use-in-uae/
 
 &nbsp;``````
+http://sahrzad.net/blog/unblock-websites-uae/
